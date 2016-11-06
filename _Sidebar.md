@@ -3,7 +3,6 @@
  * [Flow](https://github.com/Malexion/iterate-js/wiki/Flow)
  * [Blend](https://github.com/Malexion/iterate-js/wiki/Blend)
  * [Bytes To Image Src](https://github.com/Malexion/iterate-js/wiki/Bytes-To-Image-Src)
- * [Bytes To Canvas](https://github.com/Malexion/iterate-js/wiki/Bytes-To-Canvas)
 * [Classes](https://github.com/Malexion/iterate-js/wiki/Classes)
  * [Condition Chain](https://github.com/Malexion/iterate-js/wiki/Condition-Chain)
  * [String Parser](https://github.com/Malexion/iterate-js/wiki/String-Parser)
