@@ -19,7 +19,7 @@ Wrapper for weakmap private class variables.
       }, 
       set: function(value) { 
         // Easy setter will follow the path chain to set your property and init empty objects along the way if it has to.
-        return store.set(this, 'type', value); 
+        store.set(this, 'type', value); 
       } 
     },
     points: {
@@ -27,7 +27,7 @@ Wrapper for weakmap private class variables.
         return store.get(this, 'info.points'); 
       }, 
       set: function(value) { 
-        return store.set(this, 'info.points', value); 
+        store.set(this, 'info.points', value); 
       } 
     }
   });
