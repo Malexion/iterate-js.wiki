@@ -6,7 +6,12 @@
 ```javascript
 var style = new __.lib.StyleParser({ height: '100px' });
 
-style.update({ height: '200px', width: '50px', 'font-style': 'bold', 'overflow-y': 'auto' });
+style.update({ 
+   height: '200px', 
+   width: '50px', 
+   'font-style': 'bold', 
+   'overflow-y': 'auto' 
+});
 style['width'] = '50%';
 style.remove('font-style');
 style.update('overflow-y: scroll;');
