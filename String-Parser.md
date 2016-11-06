@@ -18,6 +18,9 @@
     ' ': function() {
       // ignore space characters
     },
+    '!': function(c, i, s, event) {
+      event.skip = 5; // skip the next 5 characters in the string.
+    },
     'and': function(phrase, idx, fullString, event) {
       build.push('[{0}]'.format(phrase));
       build.push('');
