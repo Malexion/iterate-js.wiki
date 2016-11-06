@@ -11,7 +11,7 @@ var target = [
    { name: 'foobar', income: 100000000 }
 ];
 var result = __.flow(target)
-               .isSet()
+               .isArray()
                .sort({ dir: 'desc', key: x => x.income })
                .map(x => x.name)
                .filter(x => x.contains('a'))
