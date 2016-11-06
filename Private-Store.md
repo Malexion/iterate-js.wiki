@@ -7,10 +7,18 @@ Wrapper for weakmap private class variables.
   var store = new __.lib.PrivateStore();
 
   var Shape = __.class(function(type) {
-      store.bind(this); // bind to init store for new class
-      store.context(this, function(private) { // access all privates with store.context
+      // bind to init store for new class, second param is optional for initial privates
+      store.bind(this, { 
+         type: '',
+         info: {
+            points: -1
+         }
+      }); 
+
+      // access all privates with store.context
+      store.context(this, function(private) { 
           private.type = type;
-          private.info = { points: 0 };
+          private.info.points = 0;
       });
   }, {
     type: { 
