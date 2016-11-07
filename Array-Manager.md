@@ -2,6 +2,8 @@
 
 * `[options]` [Optional] option params and initial array.
 
+Attempt at a multipurpose array manager for aurelia repeat.for bindings.
+
 ## Examples
 ```javascript
 var manager = new __.lib.ArrayManager({
