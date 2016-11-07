@@ -1,4 +1,5 @@
 * [Home](https://github.com/Malexion/iterate-js/wiki/)
+* [iterate-js-lite](https://github.com/Malexion/iterate-js-lite/wiki/)
 * [Functions](https://github.com/Malexion/iterate-js/wiki/Functions)
  * [Flow](https://github.com/Malexion/iterate-js/wiki/Flow)
  * [Blend](https://github.com/Malexion/iterate-js/wiki/Blend)
