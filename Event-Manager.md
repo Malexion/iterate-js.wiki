@@ -2,6 +2,8 @@
 
 * `[options]` [Optional] Base events that you can assign into the manager.
 
+A very simple basic manager experiment, delegate isn't listed but it exists as a function that I wasn't sure on the implementation.
+
 ## Examples
 ```javascript
 var manager = new __.lib.EventManager({
