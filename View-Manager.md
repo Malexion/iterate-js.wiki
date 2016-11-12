@@ -9,7 +9,7 @@ Intended to be used with aurelia repeat.for attribute to show active elements.
 var manager = new __.lib.ViewManager({
    views: [
       { name: 'view 1', someFunc: () => {} },
-      { name: 'view 2', default: true, someFunc: () => {} },
+      { name: 'view 2', someFunc: () => {}, default: true },
       { name: 'view 3', someFunc: () => {} },
       { name: 'view 4', someFunc: () => {} }
    ],
